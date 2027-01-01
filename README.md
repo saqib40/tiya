@@ -2,6 +2,10 @@
 
 Tiya is a local, private LaTeX editor with a bundled Tectonic engine. Open a project folder, edit source files, and preview the compiled PDF without installing a separate TeX distribution.
 
+[![Tiya launch film preview](docs/media/tiya-launch.gif)](https://github.com/saqib40/tiya/blob/main/docs/media/tiya-launch.mp4)
+
+*[Watch the full 1080p video with audio](https://github.com/saqib40/tiya/blob/main/docs/media/tiya-launch.mp4) (use **Download raw file** on GitHub) — built with [bayaan](https://github.com/saqib40/bayaan) and Remotion.*
+
 ## Download
 
 Download the latest Linux, macOS, or Windows installer from the [latest release](https://github.com/saqib40/tiya/releases/latest).
